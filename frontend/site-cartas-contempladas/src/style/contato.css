@@ -1,0 +1,247 @@
+/* CONTATO */
+
+.sectionContato{
+    
+    background-color: #242424;
+}
+
+.container-contato{
+    
+    color: #ffffff;
+    text-align: center;
+    padding: 3rem;
+    margin-bottom: 3rem;
+    margin-top: 3rem;
+}
+
+.title-contato{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3rem;
+    flex-direction: column;
+}
+
+.title-contato h1{
+    margin-top: 3rem;
+    border-radius: 10px;
+    color: #ffffff;
+    text-shadow:1px;
+    font-size: 2rem;
+}
+.title-contato p{
+    color: #ffffff;
+    text-shadow:1px;
+    font-size: 1.5rem;
+}
+/* CONTATO FORM INPUT */
+.form{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+
+.form label{
+    font-size: 1.2rem;
+    margin: 0 0.4rem;
+}
+
+.form input{
+    padding: 0.5rem;
+    background-color: #F6F6F6;
+    border: none;
+    border-bottom: 2px solid;
+    height: 40px;
+}
+
+input:focus {
+    outline: none;
+  }
+
+  textarea:focus{
+    outline: none;
+  }
+
+.form1, .form2{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 1rem;
+}
+
+.name{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.name input{
+    width:500px;
+    text-align: center;
+}
+
+.contato-BC{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 1.5rem;
+}
+
+.contato-BC label{
+    display: flex;
+    flex-direction: column;
+    margin:0 2rem;
+}
+
+.contato-BC input{
+    text-align: center;
+    width: 240px;
+    display: flex;
+}
+
+.phone{
+    margin-right: 10px;
+}
+
+.money{
+    margin-left: 10px;
+}
+
+.email{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.email input{
+    width: 500px;
+    text-align: center;
+}
+
+.text-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-form textarea{
+    width: 500px;
+    height: 100px;
+    font-size: 1rem;
+    text-align: center;
+    resize: none;
+    padding: 10px;
+    overflow: hidden;
+    border: none;
+    border-bottom: 2px solid;
+    background-color: #F6F6F6;
+}
+
+#btn-submit{
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+#btn-submit:hover{
+    background-color: #67CB57;
+}
+
+textarea , input{
+    margin-top: 20px;
+    border-radius: 5px 5px 0px 0px;
+
+}
+
+
+/* Estilo persializado parceiro  */
+
+.phoneParceiro{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    margin-bottom: 1rem;
+}
+
+.phoneParceiro input{
+    text-align: center;
+}
+
+.moneyParceiro{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    margin-bottom: 1rem;
+}
+
+.moneyParceiro input{
+    text-align: center;
+}
+
+#alert{
+    margin-top:2rem;
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+@media(max-width:1100px){
+    .container-contato{
+        padding: 0;
+    }
+}
+
+@media(max-width:730px){
+    .phoneParceiro{
+        width: 300px;
+    }
+    .moneyParceiro{
+        width: 300px;
+    }
+    .phone{
+        width: 300px;
+    }
+    .money{
+        width: 300px;
+    }
+
+    .email input{
+        width: 300px;
+    }
+
+    .name input{
+        width: 300px;
+    }
+
+    .text-form textarea{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 300px;
+    }
+
+    .contato-BC {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .div-money, .div-phone, .money, .phone{
+        margin: 0;
+        width: 300px;
+    }
+
+    .money input, .phone input{
+        width: 300px;
+    }
+
+    #btn-submit{
+        margin-bottom: 1rem;
+    }
+
+}

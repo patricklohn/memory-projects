@@ -1,0 +1,55 @@
+const campos = "media_type,media_url,permalink";
+const limite = 25;
+const token = "IGQWRNQ0ZAhODRLRFVWWHlWRDktTmdxT0hPOU9wb1puVjdtbld2bmpfZAmpoQWNyVVdJTmZAmUHZADRHpFWThrT21IYllIMUVsbVlyS1BYVm1Ka3psOVlST1Y4eWt0R0xNdmROV01pSnRkc1B1a3o0VXlkcjMwRFBKc2sZD"
+const baseURL = `https://graph.instagram.com/me/media?fields=${campos}&access_token=${token}&limit=${limite}`;
+const executef = () =>{
+    $('.owl-carousel').owlCarousel({
+        loop:true,
+        margin:10,
+        responsiveClass:true,
+        responsive:{
+            0:{
+                items:1,
+                nav:true
+            },
+            600:{
+                items:3,
+                nav:false
+            },
+            1000:{
+                items:5,
+                nav:true,
+                loop:false
+            }
+        }
+    })
+}
+
+
+fetch(baseURL)
+    .then(response => response.json())
+    .then((data) => {
+        const container = document.querySelector(".containerInsta");
+        data.data.forEach((item) => {
+            const mediaType = item.media_type; // Corrigido para media_type
+            const mediaUrl = item.media_url; // Mantido como media_url
+            const urlPermalink = item.permalink; // Mantido como permalink
+
+            if (mediaType !== "VIDEO") {
+                const divInsta = document.createElement("div");
+                container.appendChild(divInsta);
+                const linkAncor = document.createElement("a");
+                linkAncor.href = urlPermalink;
+                linkAncor.target = "_blank";
+                linkAncor.classList.add("containerA");
+                divInsta.appendChild(linkAncor);
+                const imgElement = document.createElement("img");
+                imgElement.src = mediaUrl;
+                imgElement.classList.add("container-img");
+                linkAncor.appendChild(imgElement);
+            }
+        });
+        executef();
+    }).catch((error) => console.log(error));
+
+

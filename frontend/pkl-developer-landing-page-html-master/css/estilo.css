@@ -1,0 +1,285 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/*classes auxiliares*/
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding:0 2%;
+}
+
+.clear{
+    clear:both;
+}
+
+.w33{
+    float: left;
+    width: 33.3%;
+}
+
+.center{
+    text-align: center;
+}
+
+
+/*Classes usaveis*/
+
+
+/*Cabecario*/
+.cabecario{
+    background: white;
+    opacity: 2;
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+    margin-bottom: 15px fixed;
+    background-attachment: fixed;
+}
+
+.barTop-Logo{
+    padding-left:5px;
+    float: left;
+}
+
+header{
+    border-bottom: 1px solid rgb(3, 0, 49);
+
+}
+
+.menu{
+    float: right;
+    display: flex;
+    font-size: 55px;
+    padding:10px;
+    padding-right: 25px;
+    font-weight: lighter;
+}
+
+.menu p{
+    padding-right: 40px;
+}
+
+/*Fim de cabecario*/
+
+/*Section presentation*/
+
+.presentation{   
+background-color: rgb(121,121,121);
+padding-top:85px;
+border-bottom: 1px solid black ;
+display: flex;
+
+}
+.banner {
+    background-image:url(../Img/Lorenzo.jpg);
+    width: 500px;
+    height: 600px;
+    padding-left: 800px;
+    background-repeat: no-repeat;
+    background-position:60%  0; 
+}
+
+.text-presentation{
+    text-align: center;
+    padding: 25px;
+
+}
+p.icon{
+    font-size:35px;
+}
+p.text-icon{
+    font-size: 20px;
+    font-weight: lighter;
+}
+
+
+/*Fim presentation*/
+
+/*Projeto*/
+
+.projeto-sec{
+    padding-top: 20px;
+}
+
+.projeto{
+    text-align: center;
+    padding: 20px;
+}
+
+.projeto p{
+    padding-top: 1px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.projeto h1{
+    text-align: center;
+    padding-bottom: 2px;
+    border-bottom: 2px solid red ;
+    display: inline-block;
+    margin-bottom: 20px;
+
+}
+
+.projeto nav{
+    padding: 25px 0;
+    text-align: center;
+    display: inline-block;
+}
+
+.projeto nav h3{
+    border-bottom: 2px solid red;
+    display: inline-block;
+    margin-bottom: 10px ;
+}
+
+/*Fim Projeto*/
+
+/*equipe*/
+.equipe{
+    display: flex;
+    background:rgb(121,121,121);
+    border:1px solid black;
+}
+.chefe{
+    background-image: url(../Img/PatrickEdit.png);
+    height: 500px ;
+    width: 500px;
+    float: right;
+    background-repeat: no-repeat;
+    position: relative;
+    border-left:1px solid black;
+    border-right: 1px solid black;
+}
+
+.chefe-apresenta{
+    float: left;
+    position: relative;
+    text-align: center;
+    padding-left: 28%;
+    padding-top: 50px;
+    padding-right: 40%;
+}
+
+.chefe-apresenta h2 {
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    font-size: 40px;
+    font-weight: lighter;
+    border-bottom: 1px solid white;
+}
+
+.chefe-apresenta h3 {
+    padding-bottom: 30px;
+    font-size: 25px;
+    font-weight: lighter;
+}
+
+.chefe-apresenta li{
+    font-size: 20px;
+}
+
+
+/*fim equipe*/
+
+/*Footer*/
+footer.footer1{
+    background:#000000 ;
+    padding:20px 0;
+    color: rgb(255, 255, 255);
+}
+
+
+footer.footer1 h2{
+    font-weight: normal;
+    font-size: 24px;
+}
+
+footer.footer1 p{
+    margin-top: 8px;
+    font-weight: lighter;
+}
+
+footer.footer1 a{
+    display: block;
+    color:rgb(255, 255, 255);
+    text-decoration: none;
+}
+div.group-icons a{
+    display: inline-block;
+    margin:5px 10px;
+    font-size: 40px;
+}
+
+footer.footer2{
+    color: white;
+    text-align: center;
+    background:rgb(100, 100, 100) ;
+    padding: 10px 0;
+}
+/*Fim Footer*/
+
+
+
+
+
+
+
+/*Responsividade*/
+@media screen and (max-width: 2115px) {
+    .chefe-apresenta{
+        padding-left: 30%;
+        padding-right: 20%;
+    }
+}
+
+@media screen and (max-width: 1385px) {
+    .chefe-apresenta{
+        padding-left: 15%;
+        padding-right: 20%;
+    }
+
+    section.presentation{
+        display: block;
+    }
+
+    .banner{
+        border-bottom:1px solid black;
+        padding-right: 25%;
+    }
+}
+
+@media screen and (max-width: 1385px) {
+    .chefe-apresenta{
+        padding-left: 150px;
+        
+
+    }
+
+    .equipe{
+        display: block;
+    }
+
+    .chefe{
+        display: flex;
+        width: 500px;
+        height: 500px;
+        border-top: 1px solid black;
+    }
+
+    section.presentation{
+        display: block;
+    }
+
+    .banner{
+        border-bottom:1px solid black;
+        padding-left: 400px;
+        
+    }
+}
+
+/*Fim Responsividade*/

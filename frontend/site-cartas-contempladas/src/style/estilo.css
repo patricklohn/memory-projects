@@ -1,0 +1,931 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: Roboto;
+}
+body {
+    overflow-x: hidden;
+}
+
+
+html {
+    height: 100%;
+}
+a {
+
+    color: #f7f7f7;
+}
+
+/* SCROOL */
+
+/* DROP MENU */
+.MenuBar ul ul{
+  display: none;
+  
+  background-color: #67cb57;
+  position: absolute;
+}
+
+.MenuBar ul li:hover ul{
+  display: block;
+  
+}
+.MenuBar ul ul{
+  width: 217px;
+  margin-top: 0.4rem;
+  height: 100px;
+  text-align: center;
+  align-items: center;
+  border-radius: 0px 0px 10px 10px;
+  
+}
+/* .MenuBar ul ul a{
+  transition:  background 0.6s;
+} */
+.subitem:hover .dropdown-toggle,
+.subitem.hover .dropdown-toggle {
+  background-color: #67cb57;
+}
+.MenuBar ul ul li a{
+  display: block;
+}
+
+
+
+header.scroll {
+    background-color: #ffffff;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #ffffff;
+}
+
+::-webkit-scrollbar {
+    background-color: #ffffff;
+    width: 2px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #67CB57;
+    border-radius: 15px;
+}
+
+.menu-containers {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .menu-buttons {
+    background-color: #67CB57;
+    border: none;
+    padding: 10px;
+  }
+  
+  .submenus {
+    display: none;
+    position: absolute;
+    top: 100%;
+    
+    background-color: #4c9e3f;
+    padding: 10px;
+    width: 80%;
+  }
+  
+  .menu-containers:hover .submenus{
+    display: block;
+  }
+
+  .submenus li{
+    text-align: center;
+    align-items: center;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+
+  }
+
+/* TESTE */
+/* .submenuss {
+  display: none;
+  position: absolute;
+  top: 100%;
+  
+  background-color: #4c9e3f;
+  padding: 10px;
+  width: 100%;
+}
+
+.subitem:hover .submenuss{
+  display: block;
+}
+
+.submenuss li{
+  text-align: center;
+  align-items: center;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+
+} */
+/* TESTE */
+
+/* HEADER */
+body{
+    background-color: #111;
+}
+
+.contatoHeader {
+    background-color: #292929;
+    display: flex;
+    color: #c0c0c0;
+    justify-content: center;
+    padding: 0.4rem;
+  }
+  
+  .contatoHeader p {
+    margin-right: 2rem;
+  }
+  
+  .contatoHeader a {
+    color: #c0c0c0;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 2rem;
+  }
+  
+  .contatoHeader a:hover {
+    color: #fff;
+  }
+  
+  .contatoHeader i {
+    margin-right: 0.8rem;
+  }
+  
+  .menuHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    margin: 1rem 3rem;
+    text-align: center;
+    color: #f7f7f7;
+  }
+  
+  .menuByHeader img {
+    width: 20rem;
+  }
+  
+  .atalhoCartas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+  }
+  
+  .atalhoCartas a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    background-color: #67cb57;
+    border-radius: 15px;
+    margin-top: 0.5rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.5s;
+    color: #f7f7f7;
+    font-weight: bolder;
+  }
+  
+  .atalhoCartas a:hover {
+    background-color: #ffd700;
+  }
+  
+  .atalhoCartas > .submenu {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    padding: 10px;
+    top: 100%;
+    left: 0;
+  }
+  
+  .atalhoCartas:hover > .submenu {
+    display: block;
+  }
+  
+  .atalhoCartas > .submenu a {
+    display: block;
+    color: #000;
+    text-decoration: none;
+    padding: 5px;
+  }
+  
+  .atalhoCartas > .submenu a:hover {
+    background-color: #ccc;
+  }
+  
+  .menuByNav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 9rem;
+  }
+  
+  .MenuBar ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1.4rem;
+    font-size: 1.3rem;
+    
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .MenuBar a{
+    color: #fff;
+    padding: 0.5rem;
+    border-radius: 4px;
+  }
+
+  .subitem p {
+    color: #fff;
+  }
+  
+  .MenuBar i {
+    padding: 0;
+    margin: 0;
+  }
+  
+  .MenuBar a:hover {
+    background-color: #67cb57;
+    transition: 0.5s;
+    color: #fff;
+  }
+  
+  .mobile-menu button {
+    background-color: #111;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 1rem;
+  }
+  
+  .mobile-menu i {
+    color: #fff;
+    font-size: 2rem;
+    padding: 0.5rem;
+    border-radius: 10px;
+  }
+  
+  .mobile-menu i:hover {
+    background-color: #f7f7f7;
+    transition: 0.5s;
+    color: #696969;
+  }
+  
+  .ignoret {
+    display: none;
+  }
+  
+  .open {
+    display: block;
+  }
+
+  .atalhoCartas .submenu {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    padding: 10px;
+    top: 100%;
+    left: 0;
+  }
+  
+  .atalhoCartas.submenu-ativo .submenu {
+    display: block;
+  }
+
+  .submenu{
+    position: absolute;
+
+  }
+
+
+  .submenu li{
+    margin-bottom: 5px;
+  }
+
+/* FIRST SECTION */
+/* PARALAX */
+.parallax-container {
+    margin-top: 5rem;
+    position: relative;
+    height: 600px; 
+    overflow: hidden;
+  }
+  
+  .parallax-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../img/fotoTeca/newYork.jpg');
+    background-size: cover;
+    background-position: center;
+    transform: translate3d(0, 0, 0);
+  }
+
+/* END FIRST SECTION */
+
+
+/* SECOND SECTION */
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   flex-direction: column;
+    color: #fff;
+}
+    .main h1{
+        margin-top: 190px;
+        font-size: 36px;
+    }
+
+    .main h2{
+        margin-top: 20px;
+        font-size: 30px;
+    }
+
+  /* END SECOND SECTION */
+
+  /* THREE SECTION */
+  .threeSection{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  .bloco{
+    margin-top: 15rem;
+    display: flex;
+    justify-content: center;
+   
+  }
+  .blocoFour{
+    margin-top: 15rem;
+    display: flex;
+    justify-content: center;
+  }
+  .right{
+    margin-left: 5rem;
+  }
+  .title{
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 1.5rem;
+  }
+  .circle{
+    border-radius: 10%;
+  }
+  .text{
+    color: #fff;
+    letter-spacing: 0.1rem;
+    line-height: 1.3rem;
+    font-weight: 300;
+  }
+/* END THREE SECTION */
+
+/* FOUR SECTION */
+  .rightSecond{
+    margin-right: 5rem;
+  }
+  .fourSection{
+    margin-bottom: 10rem;
+  }
+  .myButton {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 4rem;
+  }
+
+  .myButton:hover {
+    background-color: #45a049;
+  }
+/* END FOUR SECTION */
+.MaisEmpresa{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.MaisEmpresa h1{
+  margin: 2rem;
+}
+
+.MaisEmpresa img{
+  width: 500px;
+  height: 300px;
+}
+
+/* Certificado */
+.certificado{
+  margin: 3rem;
+}
+
+.certific{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.certific img{
+  margin:2rem;
+    width: 150px;
+    margin-bottom: 1rem;
+}
+
+/* FIFTH SECTION */
+.admCosorcios{
+    text-align: center;
+    color: #c0c0c0;
+}
+
+.administradoras{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 2rem 0;
+}
+
+.administradoras img{
+    width: 300px;
+    height: 150px;
+    border-radius: 20px;
+    opacity: 0.6;
+    transition: 0.5s;
+}   
+
+.administradoras img:hover{
+    opacity: 1;
+}
+
+/* END FIFTH SECTION */
+
+/* THREE SECTION */
+.sixSection{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  .blocosSix{
+    margin-top: 7rem;
+    margin-left: 7rem;
+    margin-right: 7rem;
+    margin-bottom: 15rem;
+    display: flex;
+    justify-content: center;
+   
+  }
+  .right{
+    margin-left: 5rem;
+  }
+  .title{
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 1.5rem;
+  }
+  .circle{
+    border-radius: 10%;
+  }
+  .text{
+    color: #fff;
+    letter-spacing: 0.1rem;
+    line-height: 1.3rem;
+    font-weight: 300;
+  }
+/* END THREE SECTION */
+
+/* INSTA SECTION */
+.insta{
+    overflow: hidden;
+    color: #c0c0c0;
+    margin:5rem 0;
+}
+
+.insta h1{
+    margin: 1rem 2rem;
+}
+
+.containerInsta{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px 0;
+}
+
+.containerInsta img{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 5px 0;
+}
+
+.container-img, container-video{
+    margin:10px;
+    height: 300px;
+    width: 500px;
+    border-radius: 5px;
+}
+
+
+/* FOOTER */
+
+footer{
+    padding:0.5rem 0;
+    color: #fff;
+    background-color: #292929;
+}
+
+.container-footer{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* FOOOTER EMPRESA */
+
+.contEmpresa{
+    display: flex;
+}
+
+.contEmpresa img{
+    width: 150px;
+}
+
+.nav-redesSociais {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 1rem;
+    margin-top: 0.3rem;
+}
+
+.nav-redesSociais ul{
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    font-size: 2rem;
+}
+
+.nav-redesSociais a{
+    color: #c0c0c0;
+}
+
+.nav-redesSociais a:hover{
+    color: #fff;
+}
+
+/* FOOTER CONTATO  */
+
+.contContato{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contContato ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contContato li{
+    display: flex;
+    padding: 2px;
+}
+
+.contContato a{
+    font-size: 1.2rem;
+    color: #c0c0c0;
+}
+
+.contContato i{
+    padding-right: 10px;
+}
+
+.contContato a:hover{
+    color: #fff;
+}
+
+.bloco 
+{
+    margin-left: 7rem;
+    margin-right: 7rem;
+}
+.blocoFour {
+    margin-left: 7rem;
+    margin-right: 7rem;
+}
+
+
+
+
+/* FOOTER ENDERECO */
+
+.contEndereco{
+    margin-top: 0.2rem;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+}
+.container-footer h1{
+    color: #fff;
+    font-size: 1.4rem;
+}
+
+.time i{
+    display: flex;
+    padding-top: 0.5rem;
+    color: #c0c0c0;
+}
+
+.time p{
+    padding-left: 0.5rem;
+    font-weight: 900;
+}
+
+.local i{
+    display: flex;
+    padding-top: 0.5rem;
+}
+
+.local p{
+    padding-left: 0.5rem;
+    width: 80%;
+}
+
+.local a{
+    color: #c0c0c0;
+}
+
+.local a:hover{
+    color: #fff;
+}
+
+/* SEVENPK */
+
+#SevenPk{
+    text-align: right;
+    margin-right: 1rem;
+    margin:0.2rem 0;
+    color: #c0c0c0;
+}
+
+#SevenPk a{
+    color: #c0c0c0;
+}
+
+#SevenPk a:hover{
+    color: #fff;
+
+}
+
+.videoApresentacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10rem;
+    flex-direction: column;
+}
+
+video{
+    height: 700px;
+    width: 700px;
+}
+
+
+@media(max-width:1100px){
+    /* HEADER */
+    .menuByHeader{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    
+    .menuBar{
+        margin-top: 2rem;
+    }
+    /* FOOTER */
+    .contEmpresa{
+        flex-direction: column;
+    }
+
+    .contEmpresa{
+        margin-top: 0.5rem;
+       align-items: center;  
+    }
+
+    .container-footer{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .contContato{
+        margin-top: 1rem;
+    }
+
+    .contEndereco{
+        margin-top: 1rem;
+        display: flex;
+        align-items: center;
+    }
+
+    .local i, .time i{
+        justify-content: center;
+    }
+
+    .local p, .time p{
+        display: flex;
+        align-items: center;
+        width: 200px;
+    }
+
+    #SevenPk{
+        text-align: center;
+    }
+    
+}
+
+.myButton{
+    margin-right: 3rem;
+}
+
+@media(max-width:730px){
+    /* HEADER */
+    .menuHeader{
+        flex-direction: column;
+    }
+    .submenu{
+        position: static;
+        
+
+      }
+      .MenuBar ul ul{
+        height: 200px;
+        border: none;
+        position: relative;
+      }
+
+      .menu-containers{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+      }
+      .myButton .submenus{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .submenus{
+        width: 70%;
+      }
+
+
+
+
+      .has-submenu .submenu{
+        padding: 0;
+      }
+
+      .submenu li{
+        padding: 0.5rem;
+      }
+    .atalhoCartas{
+        margin-top: 1rem;
+    }
+    .menuByHeader{
+        flex-direction: column;
+    }
+    .MenuBar ul{
+        margin-top: 0.9rem;
+        flex-direction: column;
+        text-align: center;
+        padding: 3rem;
+        
+        font-size: 1.3rem;
+    }
+    .submenu{
+        padding: 10px;
+    }
+    .contatoHeader {
+        display: flex;
+        padding: 0;
+        font-size: 0.7rem;
+    }
+    .desactive{
+        display: none;
+    }
+    .mobile-menu{
+        margin-top: 1rem;
+        display: flex;
+    }
+   .parallax-container{
+    display: none;
+   }
+
+   .bloco  {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin: 0;
+    margin-top: 10rem;
+   }
+
+   .circle{
+    width: 300px;
+   }
+
+   .right{
+    margin: 0;
+   }
+   .rightSecond{
+    width: 100%;
+    margin: 0;
+   }
+.blocoFour{
+    margin: 0;
+}
+
+
+   .fourSection{
+    flex-direction: column-reverse;
+   }
+
+   .blocosSix{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+   }
+   video{
+    width: 100%;
+   }
+
+   .myButton{
+    width: 70%;
+    margin-top:2rem;
+    margin-right: 0px;
+   }
+   .blocoFour{
+    flex-direction: column-reverse;
+    display: flex;
+    margin-top: 15rem;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+   }
+   .text{
+    margin-top: 5rem;
+    margin: 2rem;
+    
+   }
+   .main h1{
+    margin-bottom: 0.1rem;
+   }
+   .main h2{
+    margin-bottom: 5rem;
+   }
+   .blocosSix{
+    margin-left: 0;
+    margin-right: 0;
+   }
+
+   .certific{
+    display: flex;
+    flex-direction: column;
+   }
+}

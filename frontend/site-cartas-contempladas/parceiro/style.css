@@ -1,0 +1,33 @@
+.sectionContato{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+/* video{
+    margin-top: 4rem;
+    width: 500px;
+    height: 800px;
+} */
+
+/* .video-container{
+    margin-top: 10px;
+} */
+
+iframe{
+    margin-top: 10rem;
+    width: 400px;
+    height: 700px;
+    border-radius: 10px;
+}
+
+@media(max-width:730px){
+    .sectionContato{
+        flex-direction: column;
+    }
+    video{
+        margin-top: 2rem;
+        width: 100%;
+        height: 600px;
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "extends": "@rocketseate/eslint-config/react",
+    "rules": {
+        "no-unused-vars": "off",
+        "no-console": "off"
+    }
+}

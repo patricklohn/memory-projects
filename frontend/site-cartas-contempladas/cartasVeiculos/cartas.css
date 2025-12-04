@@ -1,0 +1,194 @@
+.blur-background {
+    position: relative;
+  }
+  
+  /* Pseudo-elemento para aplicar blur */
+  .blur-background::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    backdrop-filter: blur(5px);
+    pointer-events: none; 
+    z-index: 999; 
+  }
+
+.mock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:1rem 0;
+}
+
+.mock-table{
+    color: #000;
+    background-color: #fff;
+    padding: 0.5rem;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    width: 1000px;
+    box-shadow: 5px 5px 10px #67cb57;
+    margin-bottom: 20px;
+}
+
+.mock-table:hover {
+    background-color: #67cb57;
+    color: #fff;
+}
+
+.mock-table th{
+    padding-right: 12px;
+}
+
+.mock-table td{
+    padding: 5px 20px;
+}
+
+td img{
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+}
+
+td input{
+    width: 1.4rem;
+    height: 1.4rem;
+}
+
+
+/* Estilo para os checkboxes */
+#CalcularCartas{
+    border: none;
+    position: fixed;
+    bottom: 200px;
+    right: 30px;
+    transition: 0.5s;
+    padding: 10px;
+    background-color: #67CB57;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+#CalcularCartas:hover{
+    background-color: #ffd700;
+}
+
+.envioBtn{
+    position: fixed;
+    bottom: 150px;
+    right: 30px;
+    transition: 0.5s;
+    padding: 10px;
+    background-color: #67CB57;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.envioBtn:hover{
+    background-color: #ffd700;
+}
+
+.noneEnvie{
+    display: none;
+}
+
+#somaCartas{
+    display: flex;
+    position: fixed;
+    top: 37%;
+    left: 37%;
+    z-index: 1000;
+}
+
+.containerSomaCartas{
+    filter: none;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    width: 500px;
+    height: auto;
+    border-radius: 10px;
+    Box-shadow: rgba(50, 255, 36, 0.40) 0px 0px 100px 35px;
+    -webkit-box-shadow: rgba(50, 255, 36, 0.40) 0px 0px 100px 35px;
+    -moz-box-shadow: rgba(50, 255, 36, 0.40) 0px 0px 100px 35px;
+}
+
+.somaCartasTitle{
+    display: flex;
+    justify-content: space-between;
+    padding: 1.2rem;
+}
+
+.somaCartasTitle button{
+    padding: 6px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.somaValue{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    padding: 0 1.2rem;
+}
+
+.codigoCartas h3{
+    padding: 1.2rem;
+}
+
+.codigoCartas p{
+    padding: 0 1.2rem;
+    text-align: center;
+}
+
+.somaMenu{
+    padding: 1.2rem;
+    cursor: pointer;
+    text-align: center;
+}
+
+.somaMenu a{
+    color: #fff;
+    background-color: #67CB57;
+    
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.somaMenu a:hover{
+    background-color: #ffd700;
+}
+
+
+@media(max-width:730px){
+    .mock-table{
+        width: 300px;
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+    }
+    .mock-table tr{
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .mock-table th{
+        margin: 0;
+    }
+    .mock-table td{
+        padding: 0;
+    }
+    #somaCartas{
+        top: 5%;
+        left: 5%;
+    }
+    .containerSomaCartas{
+        width: auto;
+        height: auto;
+    }
+}
